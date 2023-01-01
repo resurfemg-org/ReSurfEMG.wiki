@@ -6,4 +6,6 @@ The library provides a clinical interface as well as a researcher interface, wit
 
 If you have ideas or comments on the library you can open a ticket (an issue) or email us.
 
+If you want to use the library, but are just starting with code and may have to contact us for help, we recommend the stack of tools most of the team uses: Git for version control, Conda/Anaconda for package management and a common integrated development environment (IDE) e.g. VSCode. Of course you may be on a Linux using mamba already or have another setup, and that will be fine as well. 
+
 ![logo](https://github.com/ReSurfEMG/ReSurfEMG/blob/main/Logo_rond_tekst.svg)
