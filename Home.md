@@ -4,7 +4,7 @@ ReSurfEMG is a Python library that aims to provide a tool for automated analysis
 
 The library provides a clinical interface as well as a researcher interface, with multiple options for filtering of noise and ECG and analysis options. The library is intended to be the product of consensus in the clinical and research practice on how to analyze respiratory surface EMG. 
 
-If you have ideas or comments on the library you can open a ticket (an issue) or email us by contacting Dr. E. Mos-Oppersma ([e.mos-oppersma@utwente.nl](mailto:e.mos-oppersma@utwente.nl))..
+If you have ideas or comments on the library you can open a ticket (an issue) or email us by contacting Dr. E. Mos-Oppersma ([e.mos-oppersma@utwente.nl](mailto:e.mos-oppersma@utwente.nl)).
 
 If you want to use the library, but are just starting with code and may have to contact us for help, we recommend the stack of tools most of the team uses: Git for version control, Conda/Anaconda for package management and a common integrated development environment (IDE) e.g. VSCode. Of course you may be on a Linux using mamba already or have another setup, and that will be fine as well. 
 
